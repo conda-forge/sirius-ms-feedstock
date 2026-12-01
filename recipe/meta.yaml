@@ -1,4 +1,4 @@
-{% set version = "6.5.4" %}
+{% set version = "6.6.4" %}
 {% set siriusDistDir = "sirius_gui_dist" %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/sirius-ms/sirius/archive/refs/tags/v{{ version }}.zip
-    sha256: 98450d47fab45c36e7ddf6cfd79cd98cad7829536f5a359557a911238219e393
+    sha256: 9a10144068ac695709eef5682ac5267c255d5d91c5a31ed5b71c704b85d8c821
 
 build:
 #  skip: {{ ('linux' in target_platform and 'aarch64' in target_platform) or ('ppc64le' in target_platform) }}
